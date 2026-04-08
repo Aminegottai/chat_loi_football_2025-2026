@@ -1,4 +1,4 @@
-# Chatbot "Lois du Football" — Sans Docker (Groq + FAISS)
+# Chatbot "Lois du Football" — (Groq + FAISS)
 
 But :
 - Indexer ton PDF FR (124 pages) en "sous-pages" contextuelles.
